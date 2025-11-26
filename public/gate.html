@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hawkins Lab — The Gate</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-stage="gate">
+    <div class="container">
+        <div class="content-box">
+            <h1>Hawkins Lab — The Gate</h1>
+            
+            <p class="story-text">
+                Before you stands the final barrier—the Gate. This is where it all converges.
+            </p>
+            
+            <p>
+                Collect the three fragments, decode them, and combine them. Submit the final code to attempt to unlock the Gate.
+            </p>
+            
+            <p class="monospace" style="color: #ffaa00; margin: 30px 0;">
+                [INSTRUCTION] Combine fragments in order: Entrance → Hallway → Vault<br>
+                [INSTRUCTION] Decode each fragment: Base64 → ROT13 → ASCII<br>
+                [INSTRUCTION] Submit the complete decoded string as one continuous code
+            </p>
+            
+            <div class="form-group">
+                <label for="codeInput" style="display: block; margin-bottom: 10px; color: #00e4ff; font-weight: bold;">
+                    Enter Unlock Code:
+                </label>
+                <input 
+                    type="text" 
+                    id="codeInput" 
+                    class="form-input" 
+                    placeholder="Enter the combined decoded fragments..."
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+            </div>
+            
+            <div style="text-align: center;">
+                <button id="submitBtn" class="btn btn-danger">Unlock the Gate</button>
+            </div>
+            
+            <div id="result"></div>
+        </div>
+    </div>
+    
+    <div class="breadcrumb">
+        <span class="breadcrumb-item">Stage I</span>
+        <span class="breadcrumb-separator">|</span>
+        <span class="breadcrumb-item">Stage II</span>
+        <span class="breadcrumb-separator">|</span>
+        <span class="breadcrumb-item">Stage III</span>
+        <span class="breadcrumb-separator">|</span>
+        <span class="breadcrumb-item active">Gate</span>
+    </div>
+    
+    <script src="js/hints.js"></script>
+</body>
+</html>
+

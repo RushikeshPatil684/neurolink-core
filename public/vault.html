@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hawkins Lab — Sealed Vault</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .vault-matrix::after {
+            content: "49 57 56 52";
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+            left: -9999px;
+        }
+    </style>
+</head>
+<body data-stage="vault">
+    <div class="container">
+        <div class="content-box">
+            <h1>Hawkins Lab — Sealed Vault</h1>
+            
+            <p class="story-text">
+                The vault door looms before you, covered in security panels and status displays. 
+                Only numbers remain here, embedded in the system's diagnostic output.
+            </p>
+            
+            <p>
+                The final fragment must be here. The vault's security matrix displays only numerical codes. 
+                They appear meaningless at first, but numbers sometimes correspond to characters (ASCII).
+            </p>
+            
+            <div class="vault-matrix" data-ascii="49 57 56 52" style="background: rgba(0, 228, 255, 0.1); padding: 20px; border-radius: 8px; margin: 20px 0; border: 1px solid rgba(0, 228, 255, 0.3);">
+                <p class="monospace" style="color: #00e4ff;">
+                    [VAULT STATUS] Matrix checksum: stable<br>
+                    [DIAGNOSTIC] Core systems operational<br>
+                    [SECURITY] All barriers intact
+                </p>
+            </div>
+            
+            <p class="monospace" style="color: #ffaa00; margin-top: 30px;">
+                [SYSTEM] Vault sealed. All fragments collected. Proceed to the gate.
+            </p>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="gate.html" class="btn">Approach the Gate</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="breadcrumb">
+        <span class="breadcrumb-item">Stage I</span>
+        <span class="breadcrumb-separator">|</span>
+        <span class="breadcrumb-item">Stage II</span>
+        <span class="breadcrumb-separator">|</span>
+        <span class="breadcrumb-item active">Stage III</span>
+        <span class="breadcrumb-separator">|</span>
+        <span class="breadcrumb-item">Gate</span>
+    </div>
+    
+    <script src="js/hints.js"></script>
+</body>
+</html>
+
